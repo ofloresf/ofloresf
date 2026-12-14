@@ -19,6 +19,7 @@ IT professional with over 15 years of experience, now focused on data. Recently 
 - 🤝 Actively seeking international roles in Data Engineering, Power Platform/BI, and ICT
 
 **Certified**
+
 CompTIA Data+
 Azure Fundamentals
 AWS Cloud Practitioner
