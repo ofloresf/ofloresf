@@ -18,7 +18,7 @@ IT professional with over 15 years of experience, now focused on data. Recently 
 - 🚀 Completed a data reporting and automation solutions at Montgomery College
 - 🤝 Actively seeking international roles in Data Engineering, Power Platform/BI, and ICT
 
-** Certified**
+**Certified**
 CompTIA Data+
 Azure Fundamentals
 AWS Cloud Practitioner
