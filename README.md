@@ -21,7 +21,9 @@ IT professional with over 15 years of experience, now focused on data. Recently 
 **Certified**
 
 CompTIA Data+
+
 Azure Fundamentals
+
 AWS Cloud Practitioner
 
 ### Skills
